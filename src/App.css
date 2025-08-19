@@ -1,0 +1,28 @@
+.app-container {
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  
+  .weather-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .weather-card {
+    background-color: #f4d793;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    width: 200px;
+  }
+  
+  h1 {
+    color: #333;
+  }
+  
+  h2 {
+    font-size: 20px;
+  }
+  
